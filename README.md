@@ -11,6 +11,11 @@
   <a href="https://www.credly.com/users/mouhib-fahem"><img src="https://img.shields.io/badge/Credly-Badges_v%C3%A9rifi%C3%A9s-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mouhibfahem&label=Vues%20du%20profil&color=C9A961&style=flat" alt="Vues du profil"/>
+  <a href="https://github.com/mouhibfahem?tab=followers"><img src="https://img.shields.io/github/followers/mouhibfahem?label=Followers&style=flat&color=C9A961" alt="Followers"/></a>
+</p>
+
 ---
 
 ### 👋 À propos
@@ -76,6 +81,14 @@ Badges vérifiables → **[credly.com/users/mouhib-fahem](https://www.credly.com
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mouhibfahem&show_icons=true&hide_border=true&title_color=C9A961&icon_color=C9A961&text_color=c9d1d9&bg_color=0D1117" alt="Stats GitHub"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mouhibfahem&layout=compact&hide_border=true&title_color=C9A961&text_color=c9d1d9&bg_color=0D1117" alt="Langages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mouhibfahem&hide_border=true&background=0D1117&ring=C9A961&fire=C9A961&currStreakLabel=C9A961&stroke=C9A961&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&dayLabels=c9d1d9" alt="Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mouhibfahem&hide_border=true&bg_color=0D1117&color=C9A961&line=C9A961&point=ffffff&area=true&area_color=C9A961" alt="Graphe d'activité"/>
 </p>
 
 ---
